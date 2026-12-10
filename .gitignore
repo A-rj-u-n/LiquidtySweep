@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/*.db
+logs/
+
+
+data/*.csv
+data/charts/
+data/ff_calendar_cache.json
